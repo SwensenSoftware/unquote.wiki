@@ -1,3 +1,3 @@
-[Downloads are now hosted by Swensen Software](http://www.swensensoftware.com/unquote) (Google Code no longer offers this service).
+[Downloads](http://www.swensensoftware.com/unquote) are hosted by Swensen Software.
 
-[NuGet packages are available as usual](https://www.nuget.org/packages/Unquote).
+[NuGet packages](https://www.nuget.org/packages/Unquote) are also available.
