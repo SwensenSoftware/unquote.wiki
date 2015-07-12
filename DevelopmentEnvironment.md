@@ -1,3 +1,7 @@
+_This page needs to be updated to reflect new tools and targets used for Unquote 3.x. Namely, we use VS 2013 for primary development and 2010 for .NET 4.0 only. Silverlight support was dropped._
+
+***
+
 ## Visual Studio and F# ##
 
 Development is currently done in VS 2010 with the F# 2.0 compiler. Any tier of VS will do, including the free Shell (the solution is 100% F#). Note that we cannot use VS 2012 at this time, since F# 3.0 + VS 2012 does not support Silverlight 4.
