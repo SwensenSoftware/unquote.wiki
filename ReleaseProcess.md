@@ -1,4 +1,4 @@
-_n.b. this page needs to be updated to reflect migration from Google Code to GitHub_
+This page needs to be updated to reflect migration from Google Code to GitHub_
 
 ***
 
