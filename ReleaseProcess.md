@@ -1,3 +1,7 @@
+_n.b. this page needs to be updated to reflect migration from Google Code to GitHub_
+
+***
+
 # Assumptions #
 
 The latest revision in trunk is ready for release and all unit tests pass.
