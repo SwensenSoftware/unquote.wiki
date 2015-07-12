@@ -6,16 +6,16 @@ Add support for .NET 4.5, Portable Profile 259, and Mono and expands integration
 
 _See "Breaking Changes from Unquote 2.x to Unquote 3.x" in GettingStarted for a list of breaking changes._
 
-  * [Issue 16](../issues/16) Decompiler Feature Request: escape chars in strings should be sprinted literally
-  * [Issue 88](../issues/88) Change assertion operators so that they don't conflict with F# 3.0's NullableOperators
-  * [Issue 89](../issues/89) Add .NET 4.5 and Portable Profile 259 builds while continuing support for .NET 4.0 and dropping support for Silverlight 4
-  * [Issue 103](../issues/103) Upgrade solution from F# 2.0 + VS2010 to F# 3.1 + VS2013
-  * [Issue 104](../issues/104) Official Mono support
-  * [Issue 107](../issues/107) Fuchu integration
-  * [Issue 108](../issues/108) xUnit.net 2 integration
-  * [Issue 109](../issues/109) Opening Swensen.Unquote should not shadow FSharp.Core.Operators.raise with internal raise implementation
-  * [Issue 111](../issues/111) Introduce first-class object UnquotedExpression which will be returned from unquote operator
-  * [Issue 112](../issues/112) Distinguish between exception instances and exceptions that are actually raised during reduction
+  * [Issue 16](../issues/16): Decompiler Feature Request: escape chars in strings should be sprinted literally
+  * [Issue 88](../issues/88): Change assertion operators so that they don't conflict with F# 3.0's NullableOperators
+  * [Issue 89](../issues/89): Add .NET 4.5 and Portable Profile 259 builds while continuing support for .NET 4.0 and dropping support for Silverlight 4
+  * [Issue 103](../issues/103): Upgrade solution from F# 2.0 + VS2010 to F# 3.1 + VS2013
+  * [Issue 104](../issues/104): Official Mono support
+  * [Issue 107](../issues/107): Fuchu integration
+  * [Issue 108](../issues/108): xUnit.net 2 integration
+  * [Issue 109](../issues/109): Opening Swensen.Unquote should not shadow FSharp.Core.Operators.raise with internal raise implementation
+  * [Issue 111](../issues/111): Introduce first-class object UnquotedExpression which will be returned from unquote operator
+  * [Issue 112](../issues/112): Distinguish between exception instances and exceptions that are actually raised during reduction
 
 ## v2.2.2, 6/14/12 ##
 
