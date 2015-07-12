@@ -6,7 +6,7 @@ Add support for .NET 4.5, Portable Profile 259, and Mono and expands integration
 
 _See "Breaking Changes from Unquote 2.x to Unquote 3.x" in GettingStarted for a list of breaking changes._
 
-  * [Issue 16](../issue/16) Decompiler Feature Request: escape chars in strings should be sprinted literally
+  * [Issue 16](../issues/16) Decompiler Feature Request: escape chars in strings should be sprinted literally
   * [Issue 88](https://code.google.com/p/unquote/issues/detail?id=88) Change assertion operators so that they don't conflict with F# 3.0's NullableOperators
   * [Issue 89](https://code.google.com/p/unquote/issues/detail?id=89) Add .NET 4.5 and Portable Profile 259 builds while continuing support for .NET 4.0 and dropping support for Silverlight 4
   * [Issue 103](https://code.google.com/p/unquote/issues/detail?id=103) Upgrade solution from F# 2.0 + VS2010 to F# 3.1 + VS2013
