@@ -1,3 +1,7 @@
+_Silverlight support was dropped in Unquote 3.x_
+
+***
+
 # Silverlight Support #
 
 Development for Silverlight 4 support is complete as of Unquote 2.1.0.
