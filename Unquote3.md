@@ -1,3 +1,7 @@
+_Unquote 3 was release in early 2015. This page was used during development and is now out-of-date._
+
+***
+
 # Introduction #
 
 It's been over two years since the last release of Unquote. Partly because it is version 2.2.2 is very stable, partly because breaking changes in vs2012 and F# 3.0 delayed value in upgrading from vs2010 and F# 2.0. However, things have stabilized around vs2013 and F# 3.1, so we are due for some new bits!
