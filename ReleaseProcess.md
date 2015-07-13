@@ -1,6 +1,6 @@
-_This page needs to be updated to reflect migration from Google Code to GitHub_
+_This page needs to be updated to reflect the migration from Google Code to GitHub_
 
-***
+---
 
 # Assumptions #
 
