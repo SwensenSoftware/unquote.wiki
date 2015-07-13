@@ -6,7 +6,7 @@ _The following is an archive of comments on the old Google Code project site._
 
 **Comment by kurt.schelfthout, Jun 1, 2011**
 
-Any plans for making a NuGet? package?
+Any plans for making a NuGet package?
 
 ***
 
@@ -14,15 +14,15 @@ Any plans for making a NuGet? package?
 
 Kurt,
 
-Yes Indeed, I didn't notice your comment 'till just now, but coincidentally released a NuGet? package for the latest release on the very day you posted it: http://www.nuget.org/List/Packages/Unquote. Note that currently the package doesn't enforce the FSharp.PowerPack?.Linq dependency: I experimented with making it depend on FSPowerPack.Community, but that brings in all of the PowerPack? assemblies and also adds a goofy example .fs file to the project. For future packages, I may just include FSharp.PowerPack?.Linq directly, or create a separate standalone package for that singular assembly as a dependency. For now, I figure most F# developers already have the PowerPack? installed in the GAC.
+Yes Indeed, I didn't notice your comment 'till just now, but coincidentally released a NuGet package for the latest release on the very day you posted it: http://www.nuget.org/List/Packages/Unquote. Note that currently the package doesn't enforce the FSharp.PowerPack.Linq dependency: I experimented with making it depend on FSPowerPack.Community, but that brings in all of the PowerPack assemblies and also adds a goofy example .fs file to the project. For future packages, I may just include FSharp.PowerPack.Linq directly, or create a separate standalone package for that singular assembly as a dependency. For now, I figure most F# developers already have the PowerPack installed in the GAC.
 
 ***
 
 **Comment by kurt.schelfthout, Jun 12, 2011**
 
-Cool, thanks. Good point about PowerPack? packaging. I think then that package builders should be aware of this, and probably have a "bare" package that just installs the dependent dlls, so that other packages that use PowerPack? can safely declare that as a dependency, and one "full" package that installs the dlls and adds any fancy stuff like examples etc.
+Cool, thanks. Good point about PowerPack packaging. I think then that package builders should be aware of this, and probably have a "bare" package that just installs the dependent dlls, so that other packages that use PowerPack can safely declare that as a dependency, and one "full" package that installs the dlls and adds any fancy stuff like examples etc.
 
-Have you raised an issue with the PowerPack? team about this? I imagine many F# projects use it.
+Have you raised an issue with the PowerPack team about this? I imagine many F# projects use it.
 
 ***
 
@@ -30,27 +30,27 @@ Have you raised an issue with the PowerPack? team about this? I imagine many F# 
 
 I sent a message to Dan Mohl with those requests, the FSPowerPack.Community package is not officially supported (http://nuget.org/List/Packages/FSPowerPack.Community).
 
-Also, as of Unquote version 2.0.0, I've eliminated any explicit dependencies on any PowerPack? components. I eliminated the FSharp.PowerPack?.Linq dependency by implementing my own reflection-based quotation evaluation engine. And I've hidden the FSharp.PowerPack?.Metadata dependency by statically linking it into the Unquote assembly.
+Also, as of Unquote version 2.0.0, I've eliminated any explicit dependencies on any PowerPack components. I eliminated the FSharp.PowerPack.Linq dependency by implementing my own reflection-based quotation evaluation engine. And I've hidden the FSharp.PowerPack.Metadata dependency by statically linking it into the Unquote assembly.
 
 ***
 
 **Comment by project member stephen.swensen, Jul 12, 2011**
 
-Dan wrote back and said he liked the idea of having a "bare" package as well as having individual packages for sub-components of the PowerPack? and said that he would work on putting those together.
+Dan wrote back and said he liked the idea of having a "bare" package as well as having individual packages for sub-components of the PowerPack and said that he would work on putting those together.
 
 ***
 
 **Comment by project member stephen.swensen, Aug 9, 2011**
 
-Dan has released the new series of PowerPack? NuGet? packages: http://bloggemdano.blogspot.com/2011/08/new-f-powerpack-packages-on-nuget.html#disqus_thread
+Dan has released the new series of PowerPack NuGet packages: http://bloggemdano.blogspot.com/2011/08/new-f-powerpack-packages-on-nuget.html#disqus_thread
 
-For the next version of Unquote, I will likely stop statically linking FSharp.PowerPack?.Metadata and instead add a NuGet? dependency on FSPowerPack.Metadata.Community
+For the next version of Unquote, I will likely stop statically linking FSharp.PowerPack.Metadata and instead add a NuGet dependency on FSPowerPack.Metadata.Community
 
 ***
 
 **Comment by project member stephen.swensen, Aug 18, 2011**
 
-For now have removed the FSharp.PowerPack?.Metadata dependency entirely: http://code.google.com/p/unquote/issues/detail?id=69&can=1
+For now have removed the FSharp.PowerPack.Metadata dependency entirely: http://code.google.com/p/unquote/issues/detail?id=69&can=1
 
 ***
 
