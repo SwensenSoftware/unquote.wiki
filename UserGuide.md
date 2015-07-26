@@ -1,6 +1,6 @@
-# Getting Started #
+# User Guide #
 
-## Installation ##
+## Getting Started ##
 
 Unquote has builds targeting .NET 4.0, .NET 4.5, and Portable Profile 259 and is fully supported on Mono.
 
@@ -21,7 +21,7 @@ The '?' suffixed operators have all been replaced with equivalent '!' suffixed o
 
 The signature of `Swensen.Unquote.Operators.unquote` has been changed from `Quotations.Expr -> unit` to `Quotations.Expr -> UnquotedExpression`.
 
-## User Guide ##
+## Features ##
 
 The `Swensen.Unquote` namespace contains three `AutoOpen` modules: `Assertions`, `Operators`, and `Extensions`. Therefore you may choose to bring all of Unquote's features into top-level scope simply by opening `Swensen.Unquote` or you may choose to open individual modules or even alias individual modules for a finer level of control.
 
