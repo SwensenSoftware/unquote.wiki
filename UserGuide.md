@@ -1,6 +1,6 @@
 # User Guide #
 
-## Getting Started ##
+## Installation ##
 
 Unquote has builds targeting .NET 4.0, .NET 4.5, and Portable Profile 259 and is fully supported on Mono.
 
