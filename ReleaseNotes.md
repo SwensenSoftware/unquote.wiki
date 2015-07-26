@@ -4,7 +4,7 @@
 
 Add support for .NET 4.5, Portable Profile 259, and Mono and expands integration with test frameworks including xUnit.net 2.0 and Fuchu.
 
-_See "Breaking Changes from Unquote 2.x to Unquote 3.x" in GettingStarted for a list of breaking changes._
+_See "Breaking Changes from Unquote 2.x to Unquote 3.x" in the [User Guide](UserGuide) for a list of breaking changes._
 
   * [Issue 16](../issues/16): Decompiler Feature Request: escape chars in strings should be sprinted literally
   * [Issue 88](../issues/88): Change assertion operators so that they don't conflict with F# 3.0's NullableOperators
