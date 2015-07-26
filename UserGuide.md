@@ -2,7 +2,7 @@
 
 ## Installation ##
 
-Unquote has builds targeting both .NET 4.0, .NET 4.5, and Portable Profile 259 and is fully supported on Mono.
+Unquote has builds targeting .NET 4.0, .NET 4.5, and Portable Profile 259 and is fully supported on Mono.
 
 To use Unquote within an F# unit testing project, you must obtain and add a reference to Unquote.dll. There are two ways to obtain Unquote:
 
