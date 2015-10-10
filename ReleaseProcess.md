@@ -9,7 +9,7 @@ The latest revision in the master branch is ready for release and all unit tests
 # Build #
 
   1. `git clone` the [master branch](https://github.com/SwensenSoftware/unquote.git) to get a fresh copy of the latest
-  1. Update version numbers (`<monumental>.<significant>.<minor or bug fix>`) and commit changes
+  1. Update version numbers (`<monumental>.<significant>.<minor or bug fix>`) and commit changes (`git add -u` followed by `git commit -m "increment version number to <version> in prep for release"` and then `git push`)
     * `AssemblyVersion` and `AssemblyFileVersion` in `\Unquote\AssemblyInfo.fs`, `\Unquote.Profile259\AssemblyInfo.fs`, and `\Unquote.Net40\AssemblyInfo.fs`
   1. Run `build.bat` using `cmd.exe`
     1. Enter the version number when prompted
