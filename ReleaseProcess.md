@@ -22,6 +22,7 @@
   * Update the ReleaseNotes
     1. Create a new heading and summary description of the release
     1. Link to to the list of issue in the release (e.g. using an issue filter like `is:issue milestone:3.1.0 is:closed`). n.b. this is a departure from the Google Code practice of listing each issue inline within the Release Notes.
+  * Update any documentation
   * Upload zip to the Swensen Software hosted [downloads](http://www.swensensoftware.com/unquote)
   * Publish the NuGet package
     * Go to https://nuget.org/packages/upload and follow instructions.
