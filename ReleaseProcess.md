@@ -9,7 +9,7 @@ The latest revision in the master branch is ready for release and all unit tests
 # Build #
 
   1. `git clone` the [master branch](https://github.com/SwensenSoftware/unquote.git) to get a fresh copy of the latest
-  1. Update version numbers (`<monumental>.<significant>.<minor or bug fix>`) and commit changes (`git add -u` followed by `git commit -m "increment version number to <version> in prep for release"` and then `git push`)
+  1. Update version numbers (`<monumental>.<significant>.<minor or bug fix>`) and commit changes (`git add -u` followed by `git commit -m "increment version number to <version> in prep for release"`)
     * `AssemblyVersion` and `AssemblyFileVersion` in `\Unquote\AssemblyInfo.fs`, `\Unquote.Profile259\AssemblyInfo.fs`, and `\Unquote.Net40\AssemblyInfo.fs`
   1. Run `build.bat` using `cmd.exe`
     1. Enter the version number when prompted
@@ -18,6 +18,7 @@ The latest revision in the master branch is ready for release and all unit tests
   1. Perform quality assurance
     * Deploy `Unquote.<version>.nupkg` to a local NuGet repository and insure everything works properly through the VS 2010 and VS 2013 NuGet Package Managers
     * Unzip and test binaries in `Unquote-<version>.zip` for both F# interactive and normal F# projects.
+  1. Repeat steps 3 and 4 as needed then `git push` version number commits and any other final tweaks.
 
 # Release #
   * Update the milestone for all issues which are being included in the release to the proper version number
