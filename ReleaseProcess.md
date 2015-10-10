@@ -4,7 +4,9 @@ _This page needs to be updated to reflect the migration from Google Code to GitH
 
 # Assumptions #
 
-The latest revision in the master branch is ready for release and all unit tests pass. Build steps are performed on Windows 7, 8.1, or 10.
+* The latest revision in the master branch is ready for release and all unit tests pass
+* Build steps are performed on Windows 7, 8.1, or 10
+* All issues that will be included in the release are marked with a milestone and closed
 
 # Build #
 
