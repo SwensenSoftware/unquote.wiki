@@ -8,15 +8,15 @@ The latest revision in trunk is ready for release and all unit tests pass.
 
 # Build #
 
-  1. `svn checkout` the head revision from [trunk](https://unquote.googlecode.com/svn/trunk)
-  1. Update version numbers (`<monumental>.<significant>.<minor or bug fix>`) and commit changes to trunk
-    * `AssemblyVersion` and `AssemblyFileVersion` in `\Unquote\AssemblyInfo.fs` and `\Unquote.Silverlight\AssemblyInfo.fs`
+  1. `git clone` the [master branch](https://github.com/SwensenSoftware/unquote.git) to get a fresh copy of the latest
+  1. Update version numbers (`<monumental>.<significant>.<minor or bug fix>`) and commit changes
+    * `AssemblyVersion` and `AssemblyFileVersion` in `\Unquote\AssemblyInfo.fs`, `\Unquote.Profile259\AssemblyInfo.fs`, and `\Unquote.Net40\AssemblyInfo.fs`
   1. Run build.bat
     1. Enter the version number when prompted
     1. Check output for any errors
     1. The NuGet package and Downloads zip will be located at `\builds\Unquote-<version>\Unquote.<version>.nupkg` and `\builds\Unquote-<version>\Unquote-<version>.zip` respectively
   1. Perform quality assurance
-    * Deploy `Unquote.<version>.nupkg` to a local NuGet repository and insure everything works properly through the VS 2010 and VS 11 NuGet Package Managers
+    * Deploy `Unquote.<version>.nupkg` to a local NuGet repository and insure everything works properly through the VS 2010 and VS 2013 NuGet Package Managers
     * Unzip and test binaries in `Unquote-<version>.zip` for both F# interactive and normal F# projects.
 
 # Release #
