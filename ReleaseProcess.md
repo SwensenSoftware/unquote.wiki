@@ -33,8 +33,8 @@ Tag the head revision of the trunk with the name `<version number>`.
 # Process Improvement #
 
 The following issues have been created for improving the build and release process
-  * [Issue 74](https://code.google.com/p/unquote/issues/detail?id=74)
-  * [Issue 75](https://code.google.com/p/unquote/issues/detail?id=75)
+  * [Issue 74](../issues/74)
+  * [Issue 75](../issues/75)
 
 Other ideas
   * Consider [scripting the Downloads upload](http://code.google.com/p/support/wiki/ScriptedUploads)
