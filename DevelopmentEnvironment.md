@@ -4,7 +4,22 @@
 
 Development is primarily done in VS 2013 using the Unquote.sln solution. But VS 2010 is also used for maintaining .NET 4.0 support using the Unquote.v10.sln solution.
 
-
+We support three different framework targets (note: Silverlight 4 support was dropped as of Unquote 3.0.0) and utilize source file linking and compilation symbols
+* .NET 4.5
+ * Solution: Unquote.sln
+ * Project: Unquote.fsproj (contains all the actual source files)
+ * Test Project: UnquoteTests.fsproj (contains all the actual test source files)
+ * Compilation Symbol: n/a
+* PCL Profile 259
+ * Solution: Unquote.sln
+ * Project: Unquote.Profile259 (links to source files in the Unquote.fsproj directory)
+ * Test Project: UnquoteTests.Profile259.fsproj (links to test source files in the UnquoteTests.fsproj directory)
+ * Compilation Symbol: PORTABLE
+* .NET 4.0
+ * Solution: Unquote.v10.sln
+ * Project: Unquote.Net40 (links to source files in the Unquote.fsproj directory)
+ * Test Project: UnquoteTests.Net40.fsproj (links to test source files in the UnquoteTests.fsproj directory)
+ * Compilation Symbol: NET40
 
 ## Dependencies ##
 
