@@ -37,5 +37,5 @@ The following issues have been created for improving the build and release proce
   * [Issue 75](../issues/75)
 
 Other ideas
-  * Consider [scripting the Downloads upload](http://code.google.com/p/support/wiki/ScriptedUploads)
+  * Improve scripting downloads to Swensen Software host
   * Script NuGet package publication.
