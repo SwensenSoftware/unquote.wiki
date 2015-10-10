@@ -28,7 +28,7 @@
 
 # Finalize #
 
-Tag the head revision of the trunk with the name `<version number>`.
+Tag the release using `git tag <version number>` followed by `git push --tags`
 
 # Process Improvement #
 
