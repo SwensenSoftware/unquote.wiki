@@ -4,14 +4,14 @@ _This page needs to be updated to reflect the migration from Google Code to GitH
 
 # Assumptions #
 
-The latest revision in trunk is ready for release and all unit tests pass.
+The latest revision in the master branch is ready for release and all unit tests pass. Build steps are performed on Windows 7, 8.1, or 10.
 
 # Build #
 
   1. `git clone` the [master branch](https://github.com/SwensenSoftware/unquote.git) to get a fresh copy of the latest
   1. Update version numbers (`<monumental>.<significant>.<minor or bug fix>`) and commit changes
     * `AssemblyVersion` and `AssemblyFileVersion` in `\Unquote\AssemblyInfo.fs`, `\Unquote.Profile259\AssemblyInfo.fs`, and `\Unquote.Net40\AssemblyInfo.fs`
-  1. Run build.bat
+  1. Run `build.bat` using `cmd.exe`
     1. Enter the version number when prompted
     1. Check output for any errors
     1. The NuGet package and Downloads zip will be located at `\builds\Unquote-<version>\Unquote.<version>.nupkg` and `\builds\Unquote-<version>\Unquote-<version>.zip` respectively
