@@ -2,7 +2,7 @@
 
 ## v3.1.0, 10/10/15 ##
 
-Fix to variable binding in quotation evaluation and improved Fuchu support in FSI. This release introduces a breaking change to the signatures of `evalWith` and `evalRawWith`.
+Fix to variable binding in quotation evaluation (requiring breaking changes to the signatures of `evalWith`, `evalRawWith`, `reduceWith`, and `reduceFullyWith`) and improved Fuchu support in FSI.
 
 See [milestone issues](https://github.com/SwensenSoftware/unquote/issues?q=milestone%3A3.1.0) for complete listing of fixes and enhancements. 
 
