@@ -195,10 +195,10 @@ val it : unit = ()
 
 The following are functions which accept a variable environment for processing synthetic expressions with unbound variables:
 
-  * `val inline evalWith : Map<string,obj> -> Quotations.Expr<'a> -> 'a`
-  * `val inline evalRawWith : Map<string,obj> -> Expr -> 'a`
-  * `val inline reduceWith : Map<string,obj> -> Quotations.Expr<'a> -> Quotations.Expr`
-  * `val inline reduceFullyWith : Map<string,obj> -> Quotations.Expr<'a> -> Quotations.Expr list`
+  * `val inline evalWith : Map<Var,obj> -> Quotations.Expr<'a> -> 'a`
+  * `val inline evalRawWith : Map<Var,obj> -> Expr -> 'a`
+  * `val inline reduceWith : Map<Var,obj> -> Quotations.Expr<'a> -> Quotations.Expr`
+  * `val inline reduceFullyWith : Map<Var,obj> -> Quotations.Expr<'a> -> Quotations.Expr list`
 
 ### Extensions ###
 
