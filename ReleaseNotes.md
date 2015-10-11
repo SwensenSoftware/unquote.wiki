@@ -4,7 +4,7 @@
 
 Fix to variable binding in quotation evaluation and improved Fuchu support in FSI.
 
-See [milestone issues](../issues?q=milestone%3A3.1.0) for complete listing of fixes and enhancements. 
+See [milestone issues](https://github.com/SwensenSoftware/unquote/issues?q=milestone%3A3.1.0) for complete listing of fixes and enhancements. 
 
 ## v3.0.0, 5/17/15 ##
 
