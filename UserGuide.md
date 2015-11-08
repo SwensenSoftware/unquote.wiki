@@ -7,7 +7,7 @@ Unquote has builds targeting .NET 4.0, .NET 4.5, and Portable Profile 259 and is
 To use Unquote within an F# unit testing project, you must obtain and add a reference to Unquote.dll. There are two ways to obtain Unquote:
 
   * Install the latest version of the [Unquote NuGet package](http://www.nuget.org/List/Packages/Unquote) to your unit testing project, this will automatically add the correct reference to Unquote.dll according to your project type.
-  * Download and unzip the featured release of Unquote from the [Downloads](http://www.swensensoftware.com/unquote) page and then locate and add a reference to Unquote.dll via the Visual Studio Add Reference dialog. The .NET 4.0 builds are located in the net40 folder, the .NET 4.5 builds are located in the net45 folder, and the Portable Profile 259 builds are located in the profile259 folder.
+  * Download and unzip the featured release of Unquote from the [Downloads](http://www.swensensoftware.com/unquote) page and then locate and add a reference to Unquote.dll via the Visual Studio Add Reference dialog. The .NET 4.0, .NET 4.5, and Portable Profile 259 builds are located in the net40, net45, and profile259 folders respectively.
 
 To use Unquote in a project targeting FSharp.Core 4.4.0.0 or greater, you will need to use a [binding redirect](../issues/119) (NuGet will add the binding redirect automatically if installed from there).
 
