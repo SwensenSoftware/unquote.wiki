@@ -31,6 +31,7 @@
 
  * Tag the release using `git tag <version number>` followed by `git push --tags`
  * Manually close the milestone via the [Milestones](https://github.com/swensensoftware/unquote/milestones) page
+
 # Process Improvement #
 
 The following issues have been created for improving the build and release process
