@@ -1,5 +1,11 @@
 # Release Notes #
 
+## v3.1.1, 10/10/15 ##
+
+Add / fix support for NUnit 3.
+
+See [milestone issues](https://github.com/SwensenSoftware/unquote/issues?q=milestone%3A3.1.1) for complete listing of fixes and enhancements. 
+
 ## v3.1.0, 10/10/15 ##
 
 Fix to variable binding in quotation evaluation (requiring breaking changes to the signatures of `evalWith`, `evalRawWith`, `reduceWith`, and `reduceFullyWith`) and improved Fuchu support in FSI.
