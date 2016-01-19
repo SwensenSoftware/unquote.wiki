@@ -32,9 +32,9 @@ The `Swensen.Unquote` namespace contains three `AutoOpen` modules: `Assertions`,
 The `Swensen.Unquote.Assertions` module contains all functions used for performing unit testing assertions. These include `test`, `raises`, and a series of '!' suffixed binary infix operators. All of these operators can be used within a unit test enabled project or FSI.
 
 Unquote chooses its output source as follows
-  * if loaded in FSI then print to the console
+  * if loaded in FSI then print to the console (unless Fuchu is loaded)
   * else if xUnit or NUnit loaded in currently executing assembly, then use appropriate test failed methods
-  * else throw a `Swensen.Unquote.Assertions.AssertionFailureException` with a message
+  * else throw a `Swensen.Unquote.AssertionFailureException` with a message
 
 The following is a reference of the functions available and some examples:
 
