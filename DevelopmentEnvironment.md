@@ -37,4 +37,10 @@ Unquote itself has no non-framework dependencies. But the Unquote test and verif
 
 ## Continuous Integration ##
 
-TeamCity continuous integration server is hosted at http://teamcity.codebetter.com/project.html?projectId=project223&tab=projectOverview. Work needs to be done to make this truly functional. For now, all we have is build-ci.bat which compiles the code and packages artifacts. In fact, this CI server is long neglected and we should re-evaluate our options (e.g. AppVeyor and / or Travis). Our ultimate goal is to have a build server which can build, run tests, package artifacts, and possibly deploy releases.
+We use AppVeyor for continuous integration: https://ci.appveyor.com/project/stephen-swensen/unquote
+
+We currently build all projects and run all tests in Release mode. 
+
+CI zip artifacts are available: https://ci.appveyor.com/project/stephen-swensen/unquote/build/artifacts
+
+CI NuGet feed is not yet available but planned: https://ci.appveyor.com/nuget/stephen-swensen/unquote
