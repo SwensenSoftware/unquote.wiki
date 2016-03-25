@@ -43,4 +43,4 @@ We currently build all projects and run all tests in Release mode.
 
 CI zip artifacts are available: https://ci.appveyor.com/project/stephen-swensen/unquote/build/artifacts
 
-CI NuGet feed is not yet available but planned: https://ci.appveyor.com/nuget/stephen-swensen/unquote
+CI NuGet feed is not yet available but planned: https://ci.appveyor.com/nuget/swensensoftware/unquote
