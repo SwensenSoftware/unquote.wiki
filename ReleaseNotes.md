@@ -1,5 +1,12 @@
 # Release Notes #
 
+
+## v3.1.2, 8/6/16 ##
+
+Add / fix support for NUnit 3. Add xml docs for binary assertion operators.
+
+See [milestone issues](https://github.com/SwensenSoftware/unquote/issues?q=milestone%3A3.1.2) for complete listing of fixes and enhancements. 
+
 ## v3.1.1, 10/10/15 ##
 
 Add / fix support for NUnit 3. Add xml docs for binary assertion operators.
