@@ -14,7 +14,7 @@
     1. Check output for any errors
     1. The NuGet package and Downloads zip will be located at `\builds\Unquote-<version>\Unquote.<version>.nupkg` and `\builds\Unquote-<version>\Unquote-<version>.zip` respectively
   1. Perform quality assurance
-    * Deploy `Unquote.<version>.nupkg` to a local NuGet repository and insure everything works properly through the VS 2010 and VS 2013 NuGet Package Managers
+    * Deploy `Unquote.<version>.nupkg` to a local NuGet repository and insure everything works properly through the VS 2010 and VS 2015 NuGet Package Managers
     * Unzip and test binaries in `Unquote-<version>.zip` for both F# interactive and normal F# projects.
   1. Repeat steps 3 and 4 as needed then `git push` version number commits and any other final tweaks.
 
