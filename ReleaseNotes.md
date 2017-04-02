@@ -1,5 +1,8 @@
 # Release Notes #
 
+## [v3.2.0](https://github.com/SwensenSoftware/unquote/issues?q=milestone%3A3.2.0), 4/1/17 ##
+
+Expecto support added.
 
 ## v3.1.2, 8/6/16 ##
 
