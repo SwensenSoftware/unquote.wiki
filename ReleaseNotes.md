@@ -1,5 +1,12 @@
 # Release Notes #
 
+## [v4.0.0](https://github.com/SwensenSoftware/unquote/issues?q=milestone%3A4.0.0), 2017-11-10 ##
+
+* Add support for NetStandard 2.0 while keeping support for .NET 4.5
+* Remove support for .NET 4.0 and PCL
+* Add `trap` assertion operator
+* Remove long obsolete `?`-suffixed assertion operators (under `Assertions.Obsolete` module)
+
 ## [v3.2.0](https://github.com/SwensenSoftware/unquote/issues?q=milestone%3A3.2.0), 4/1/17 ##
 
 Expecto support added.
