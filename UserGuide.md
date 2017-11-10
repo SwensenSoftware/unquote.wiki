@@ -2,18 +2,20 @@
 
 ## Installation ##
 
-Unquote has builds targeting .NET 4.0, .NET 4.5, and Portable Profile 259 and is fully supported on Mono.
+Unquote has builds targeting .NET 4.5 and NetStandard 2.0 and is fully supported on Mono.
 
-To use Unquote within an F# unit testing project, you must obtain and add a reference to Unquote.dll. There are two ways to obtain Unquote:
+To use Unquote, install the latest version via [NuGet](http://www.nuget.org/List/Packages/Unquote)
 
-  * Install the latest version of the [Unquote NuGet package](http://www.nuget.org/List/Packages/Unquote) to your unit testing project, this will automatically add the correct reference to Unquote.dll according to your project type.
-  * Download and unzip the featured release of Unquote from the [Downloads](http://www.swensensoftware.com/unquote) page and then locate and add a reference to Unquote.dll via the Visual Studio Add Reference dialog. The .NET 4.0, .NET 4.5, and Portable Profile 259 builds are located in the net40, net45, and profile259 folders respectively.
+To use Unquote in a project targeting FSharp.Core 4.4.0.0 or greater, you will need to use a [binding redirect](../issues/119).
 
-To use Unquote in a project targeting FSharp.Core 4.4.0.0 or greater, you will need to use a [binding redirect](../issues/119) (NuGet will add the binding redirect automatically if installed from there).
+You must also obtain and install your unit testing framework of choice separately (NUnit, xUnit.net, and Fuchu/Expecto have been given special support, but any exception-based unit testing framework including MSTest is supported as well).
 
-You must also obtain and install your unit testing framework of choice (NUnit, xUnit.net, and Fuchu have been given special support, but any exception-based unit testing framework including MSTest is supported as well).
+To use Unquote within FSI, locate and add a reference to Unquote.dll using the `#r` directive (.NET 4.5 build).
 
-To use Unquote within FSI, locate and add a reference to Unquote.dll using the `#r` directive (use the .NET 4.0 or .NET 4.5 build).
+## Breaking Changes from Unquote 3.x to Unquote 4.x ##
+
+* Support for .NET 4.0 and PCL builds dropped
+* The long obsolete '?' suffixed have been removed 
 
 ## Breaking Changes from Unquote 2.x to Unquote 3.x ##
 
