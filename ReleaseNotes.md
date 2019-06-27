@@ -1,6 +1,6 @@
 # Release Notes #
 
-## [v5.0.0](https://github.com/SwensenSoftware/unquote/issues?q=milestone%3A5.0.0), 2017-11-10 ##
+## [v5.0.0](https://github.com/SwensenSoftware/unquote/issues?q=milestone%3A5.0.0), 2019-06-27 ##
 
 * Target FSharp.Core 4.6.2 in both .NET 4.5 and NetStandard 2.0 builds
 * Drop support for long deprecated test frameworks: NUnit v1, Xunit v1, Mbunit v3, and Fuchu
