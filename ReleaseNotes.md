@@ -1,5 +1,18 @@
 # Release Notes #
 
+## [v5.0.0](https://github.com/SwensenSoftware/unquote/issues?q=milestone%3A5.0.0), 2017-11-10 ##
+
+* Target FSharp.Core 4.6.2 in both .NET 4.5 and NetStandard 2.0 builds
+* Drop support for long deprecated test frameworks: NUnit v1, Xunit v1, Mbunit v3, and Fuchu
+* Add testSimple operator, which only outputs the head expression
+* Fix stripping of stacktraces from thrown exceptions
+* Fix decompilation of literal range expressions
+* Support ValueWithName decompilation and reduction to Value
+* Support NewRecord expressions
+* Support WithValue expressions that come from ReflectedDefinition(true) attributes
+* Support distinction between QuoteTyped and QuoteRaw expressions
+
+
 ## [v4.0.0](https://github.com/SwensenSoftware/unquote/issues?q=milestone%3A4.0.0), 2017-11-10 ##
 
 * Add support for NetStandard 2.0 while keeping support for .NET 4.5
