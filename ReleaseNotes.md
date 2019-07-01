@@ -5,7 +5,7 @@
 * Target FSharp.Core 4.6.2 in both .NET 4.5 and NetStandard 2.0 builds
 * Drop support for long deprecated test frameworks: NUnit v1, Xunit v1, Mbunit v3, and Fuchu
 * Add testSimple operator, which only outputs the head expression
-* Fix stripping of stacktraces from thrown exceptions
+* Fix stripping of stacktraces for exceptions raised from within quoted expressions
 * Fix decompilation of literal range expressions
 * Support ValueWithName decompilation and reduction to Value
 * Support NewRecord expressions
