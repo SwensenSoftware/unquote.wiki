@@ -20,29 +20,29 @@
 * Add `trap` assertion operator
 * Remove long obsolete `?`-suffixed assertion operators (under `Assertions.Obsolete` module)
 
-## [v3.2.0](https://github.com/SwensenSoftware/unquote/issues?q=milestone%3A3.2.0), 4/1/17 ##
+## [v3.2.0](https://github.com/SwensenSoftware/unquote/issues?q=milestone%3A3.2.0), 2017-04-01 ##
 
 Expecto support added.
 
-## v3.1.2, 8/6/16 ##
+## v3.1.2, 2016-08-06 ##
 
 Add support for evaluating private F# unions & records.
 
 See [milestone issues](https://github.com/SwensenSoftware/unquote/issues?q=milestone%3A3.1.2) for complete listing of fixes and enhancements. 
 
-## v3.1.1, 1/17/16 ##
+## v3.1.1, 2016-01-17 ##
 
 Add / fix support for NUnit 3. Add xml docs for binary assertion operators.
 
 See [milestone issues](https://github.com/SwensenSoftware/unquote/issues?q=milestone%3A3.1.1) for complete listing of fixes and enhancements. 
 
-## v3.1.0, 10/10/15 ##
+## v3.1.0, 2015-10-10 ##
 
 Fix to variable binding in quotation evaluation (requiring breaking changes to the signatures of `evalWith`, `evalRawWith`, `reduceWith`, and `reduceFullyWith`) and improved Fuchu support in FSI.
 
 See [milestone issues](https://github.com/SwensenSoftware/unquote/issues?q=milestone%3A3.1.0) for complete listing of fixes and enhancements. 
 
-## v3.0.0, 5/17/15 ##
+## v3.0.0, 2015-05-17 ##
 
 Add support for .NET 4.5, Portable Profile 259, and Mono and expands integration with test frameworks including xUnit.net 2.0 and Fuchu.
 
@@ -59,7 +59,7 @@ _See "Breaking Changes from Unquote 2.x to Unquote 3.x" in the [User Guide](User
   * [Issue 111](../issues/111): Introduce first-class object UnquotedExpression which will be returned from unquote operator
   * [Issue 112](../issues/112): Distinguish between exception instances and exceptions that are actually raised during reduction
 
-## v2.2.2, 6/14/12 ##
+## v2.2.2, 2012-06-14 ##
 
 Make all custom exception types serializable so that they may pass AppDomain boundaries. Other minor fixes and enhancements.
 
@@ -68,13 +68,13 @@ Make all custom exception types serializable so that they may pass AppDomain bou
   * [Issue 93](../issues/93): Support 'lazy' and 'assert' keywords (treat them as function applications)
   * [Issue 98](../issues/98): All exceptions should be serializable
 
-## v2.2.1, 5/21/12 ##
+## v2.2.1, 2012-05-21 ##
 
 The only purpose of this release is to add tags to the NuGet package so that it is easily searchable in the NuGet gallery. The Unquote binary is identical to version 2.2.0, which was a substantial, contemporary release.
 
   * [Issue 96](../issues/96): Add tags to nuspec
 
-## v2.2.0, 5/20/12 ##
+## v2.2.0, 2012-05-20 ##
 
 Several enhancements around operator decompilation.
 
@@ -94,7 +94,7 @@ Several enhancements around operator decompilation.
   * [Issue 95](../issues/95): Unquote.Utils namespace should not be publicly visible
 
 
-## v2.1.1, 4/11/12 ##
+## v2.1.1, 2012-04-11 ##
 
 New features and bug fixes.
 
@@ -106,7 +106,7 @@ New features and bug fixes.
   * [Issue 79](../issues/79): Decompiler Bug: local lambdas captured by quotations are sprinted with mangled names
   * [Issue 80](../issues/80): Decompiler Bug: do a better job of sprinting None values
 
-## v2.1.0, 8/18/11 ##
+## v2.1.0, 2011-08-18 ##
 
 Added Silverlight 4 support.
 
@@ -116,7 +116,7 @@ Added Silverlight 4 support.
   * [Issue 69](../issues/69): Remove FSharp.PowerPack.Metadata dependency
 
 
-## v2.0.3, 8/7/11 ##
+## v2.0.3, 2011-08-07 ##
 
 Several high-priority fixes.
 
@@ -126,7 +126,7 @@ Several high-priority fixes.
   * [Issue 63](../issues/63): When using pipe and testing for exception "raises" finds reflection exception instead
   * [Issue 64](../issues/64): Support (NoDynamicInvocation) reraise operator
 
-## v2.0.2, 7/19/11 ##
+## v2.0.2, 2011-07-19 ##
 
 Lots of added features and bug fixes including support for several more kinds of expressions.
 
@@ -143,7 +143,7 @@ Lots of added features and bug fixes including support for several more kinds of
   * [Issue 58](../issues/58): Support functions which are static or instance members of a type
   * [Issue 59](../issues/59): Omit else branch of IfThenElse expressions when it's body is only a simple tuple
 
-## v2.0.1, 7/11/11 ##
+## v2.0.1, 2011-07-11 ##
 
 Service release fixing bugs and tweaking API for new v2.0.0 features.
 
@@ -152,7 +152,7 @@ Service release fixing bugs and tweaking API for new v2.0.0 features.
   * [Issue 50](../issues/50) Bug: left shift and right shift operators fail with primitive operands of different types
   * [Issue 52](../issues/52) Evaluation and Reduction Operators with Environment API breaking Change Needed for Proper Piping
 
-## v2.0.0, 7/6/11 ##
+## v2.0.0, 2011-07-06 ##
 
 Major release featuring custom reflection-based evaluation engine resulting in significant performance improvements.
 
@@ -169,7 +169,7 @@ Major release featuring custom reflection-based evaluation engine resulting in s
   * [Issue 46](../issues/46): No assembly info available
   * [Issue 47](../issues/47): Statically link FSharp.PowerPack.Metadata
 
-## v1.3.0, 4/2/11 ##
+## v1.3.0, 2011-04-02 ##
 
 Significant release: many bug fixes and feature enhancements especially in the area of re-sugaring complex expressions.
 
@@ -187,7 +187,7 @@ Significant release: many bug fixes and feature enhancements especially in the a
   * [Issue 30](../issues/30): Decompiler Feature Request: re-sugar list and array range expressions
   * [Issue 31](../issues/31): Decompiler Bug: static PropetyGet expressions with args not sprinting args
 
-## v1.2.3, 3/13/11 ##
+## v1.2.3, 2011-03-13 ##
 
 Incremental release: bug fixes and feature enhancements.
 
@@ -197,7 +197,7 @@ Incremental release: bug fixes and feature enhancements.
   * [Issue 19](../issues/19): Decompiler Bug: TupleGet expressions involving tuples of length > 7 not handled correctly
   * [Issue 20](../issues/20): Decompiler Feature Request: name TupleGet pattern match value using "itemX" instead of "indexX"
 
-## v1.2.2, 2/23/11 ##
+## v1.2.2, 2011-02-23 ##
 
 Several bug fixes and feature enhancements.
 
@@ -209,15 +209,15 @@ Several bug fixes and feature enhancements.
   * [Issue 10](../issues/10): Type.FSharpName bug: can't handle types in modules
   * [Issue 12](../issues/12): xunit.gui.exe Output: bad newlines
 
-## v1.2.1, 2/15/11 ##
+## v1.2.1, 2011-02-15 ##
 
 Fix bug: local lambdas represented as Value fail during Application reduction rebuild.
 
-## v1.2.0, 2/13/11 ##
+## v1.2.0, 2011-02-13 ##
 
 Added `raises<'a when 'a :> exn> : Quotations.Expr -> unit` for testing expected exceptions.
 
-## v1.1.0, 2/11/11 ##
+## v1.1.0, 2011-02-11 ##
 
 Better support for exceptions within tests, expand support for more expressions
 
@@ -227,6 +227,6 @@ Better support for exceptions within tests, expand support for more expressions
   * Print "()" for function calls which 1) do not need explit type arguments 2) take only single unit arg
   * Changed FSI-mode Operator.test output to be more like unit test mode output; no longer uses tabs
 
-## v1.0.0, 2/08/11 ##
+## v1.0.0, 2011-02-08 ##
 
 Initial release
