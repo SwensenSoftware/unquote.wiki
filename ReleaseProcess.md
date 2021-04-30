@@ -12,7 +12,7 @@ These pre-release steps are performed on a branch that is a candidate for releas
 * `make test` - all tests should pass
 * `make verify` - output looks good for different test frameworks
 * (optional) push release candidates by updating `src/Unquote/Unquote.nuspec` version following SemVer2.0 pattern like `<major>.<minor>.<patch>-rc.<release candidate number>` and then executing `make push`
-* once all looks good, update `src/Unquote/Unquote.nuspec` version to final release version and Squash Merge the PR into master from the Github UI
+* once all looks good, update `src/Unquote/Unquote.nuspec` version and `src/Unquote/Unquote.fsproj` Version property to final release version and Squash Merge the PR into master from the Github UI
 
 # Release #
 
