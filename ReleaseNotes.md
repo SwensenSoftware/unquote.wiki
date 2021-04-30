@@ -1,5 +1,13 @@
 # Release Notes #
 
+## [v6.0.0](https://github.com/SwensenSoftware/unquote/issues?q=milestone%3A6.0.0), 2019-06-27 ##
+
+* Modernize build tooling around `dotnet` CLI
+* Drop .NET 4.5 support and target netstand2.0 exclusively
+* Target FSharp.Core 4.7.2 (min version)
+* Generate assemblies with correct version number (see https://github.com/SwensenSoftware/unquote/issues/152)
+* Fix op_Pipe precedence (see https://github.com/SwensenSoftware/unquote/issues/113 - thanks https://github.com/gdziadkiewicz !)
+
 ## [v5.0.0](https://github.com/SwensenSoftware/unquote/issues?q=milestone%3A5.0.0), 2019-06-27 ##
 
 * Target FSharp.Core 4.6.2 in both .NET 4.5 and NetStandard 2.0 builds
