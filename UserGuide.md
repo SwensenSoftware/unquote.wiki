@@ -2,11 +2,9 @@
 
 ## Installation ##
 
-Unquote has builds targeting .NET 4.5 and NetStandard 2.0 and is fully supported on Mono.
+Unquote netstandard2.0 FSharp.Core 4.7.2.
 
 To use Unquote, install the latest version via [NuGet](http://www.nuget.org/List/Packages/Unquote)
-
-To use Unquote in a project targeting FSharp.Core greater than 4.4.0.0, you will need to use a [binding redirect](../issues/119).
 
 You must also obtain and install your unit testing framework of choice separately (NUnit, xUnit.net, and Fuchu/Expecto have been given special support, but any exception-based unit testing framework including MSTest is supported as well).
 
