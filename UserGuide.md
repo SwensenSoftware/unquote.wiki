@@ -2,7 +2,7 @@
 
 ## Installation ##
 
-Unquote targets netstandard2.0 FSharp.Core 4.7.2.
+Unquote targets netstandard2.0 and FSharp.Core 4.7.2.
 
 To use Unquote, install the latest version via [NuGet](http://www.nuget.org/List/Packages/Unquote)
 
