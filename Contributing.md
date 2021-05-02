@@ -1,6 +1,6 @@
-If you would like to contribute to Unquote, see the list of open issues with the "help wanted" label: https://github.com/SwensenSoftware/unquote/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22 (but you can also just open a PR out of the blue or for some other issue that catches your attention that is not explicitly labeled "help wanted").
+If you would like to contribute to Unquote, see the list of open issues with the ["help wanted" label](https://github.com/SwensenSoftware/unquote/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) (but you can also just open a PR out of the blue or for some other issue that catches your attention that is not explicitly labeled "help wanted"). Issues with the "planned" label we are definitely planning to move forward with. Those without the "planned" level are in the evaluation or research phase of consideration.
 
-Create a Pull Request and submit it for review. Please include unit tests and follow existing coding convention to the best of your judgement and ability.
+Create a PR and submit it for review. Please include unit tests and follow existing coding convention to the best of your judgement and ability.
 
 Note that Unquote has a small API surface area. It is fairly feature complete. Only two new functions have been added in the past 5 years or so (`trap` and `testSimple`). Most work these days is keeping up-to-date with .NET platform changes (namely, the evolution to netstandard and net5.0), underlying Quotation changes in FSharp.Core (e.g. new quotation cases like those supporting anonymous records), or improving decompilation corner cases. That said, there have been some interesting proposals put forward to improve some of the core outputting done by Unquote such as Issue #154, Value diffs.
 
