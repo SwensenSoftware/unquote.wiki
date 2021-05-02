@@ -1,0 +1,9 @@
+If you would like to contribute to Unquote, see the list of open issues with the "help wanted" label: https://github.com/SwensenSoftware/unquote/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22 (but you can also just open a PR out of the blue or for some other issue that catches your attention that is not explicitly labeled "help wanted").
+
+Create a Pull Request and submit it for review. Please include unit tests and follow existing coding convention to the best of your judgement and ability.
+
+Note that Unquote has a small API surface area. It is fairly feature complete. Only two new functions have been added in the past 5 years or so (`trap` and `testSimple`). Most work these days is keeping up-to-date with .NET platform changes (namely, the evolution to netstandard and net5.0), underlying Quotation changes in FSharp.Core (e.g. new quotation cases like those supporting anonymous records), or improving decompilation corner cases. That said, there have been some interesting proposals put forward to improve some of the core outputting done by Unquote such as Issue #154, Value diffs.
+
+Unquote development tool-chain is built around the modern, cross-platform `dotnet` CLI version 5.0.xxx. You should be able to use any IDE or Operating System to compile Unquote, run unit tests, etc.. On-Linux or Linux-like systems, you can optionally use `make` to gain access to some optional convenience build tasks defined in the source controlled `Makefile`.
+
+Besides contributing code, just reporting bugs or ideas for enhancements as Issues is a great way to contribute and much appreciated.
