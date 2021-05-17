@@ -1,5 +1,9 @@
 # Release Notes #
 
+## [v6.1.0](https://github.com/SwensenSoftware/unquote/issues?q=milestone%3A6.1.0), 2021-05-16 ##
+
+* Improve `DateTime` and `DateTimeOffset` decompilation (namely, increase precision)
+
 ## [v6.0.0](https://github.com/SwensenSoftware/unquote/issues?q=milestone%3A6.0.0), 2021-04-30 ##
 
 * Modernize build tooling around `dotnet` CLI
