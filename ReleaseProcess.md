@@ -34,7 +34,7 @@ These release steps are performed the master branch that is ready for release
 * Tag the release using `git tag <version number>` followed by `git push && git push --tags`
 * build, pack, and push the release to NuGet.org using `make push`
 
-# Post-release #
+# Post-Release #
 
 * Update the ReleaseNotes
     1. Create a new heading and summary description of the release
