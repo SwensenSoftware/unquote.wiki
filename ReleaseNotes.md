@@ -1,5 +1,15 @@
 # Release Notes #
 
+## [v7.0.0](https://github.com/SwensenSoftware/unquote/issues?q=milestone%3A7.0.0), 2023-12-29 ##
+
+* Upgrade sdk (global.json) and test / verify projects to net8; unquote itself stays at netstandard2.0
+* FSharp.Core 4.7.2 -> 8.0.100
+* Upgrade to latest minor versions of nunit3, xunit2, and expecto9 as well as well as latest Microsoft.NET.Test.Sdk
+* Support UnboxFast quotation pattern (decompilation)
+* Add struct prefix to struct tuples and records (decompilation) - credit [Happypig375](https://github.com/Happypig375)
+* Erase implicit Module suffixes (decompilation) - credit [Happypig375](https://github.com/Happypig375)
+* Use Choice, Result, voption, Handler, Set, ResizeArray compiler aliases in type signatures - credit [Happypig375](https://github.com/Happypig375)
+
 ## [v6.1.0](https://github.com/SwensenSoftware/unquote/issues?q=milestone%3A6.1.0), 2021-05-16 ##
 
 * Improve `DateTime` and `DateTimeOffset` decompilation (namely, increase precision)
