@@ -1,5 +1,9 @@
 # Release Notes #
 
+## [v7.0.1](https://github.com/SwensenSoftware/unquote/issues?q=milestone%3A7.0.1), 2024-11-30 ##
+
+* Downgrade FSharp.Core dependency from 8.0.100 to 6.0.0 for greater support
+
 ## [v7.0.0](https://github.com/SwensenSoftware/unquote/issues?q=milestone%3A7.0.0), 2023-12-29 ##
 
 * Upgrade sdk (global.json) and test / verify projects to net8; unquote itself stays at netstandard2.0
